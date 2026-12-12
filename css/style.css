@@ -1461,3 +1461,128 @@ grid-template-columns:1fr;
 }
 
 }
+
+
+/* =========================
+   WEBSITE FOOTER
+========================= */
+
+.site-footer {
+    background: #123B46;
+    color: #ffffff;
+    padding: 55px 7% 0;
+    margin-top: 50px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 0.7fr;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+.footer-brand h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.footer-brand h4 {
+    color: #E9C46A;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.footer-brand p {
+    color: #D5E8E8;
+    line-height: 1.8;
+    font-size: 14px;
+    max-width: 380px;
+}
+
+.footer-contact h3,
+.footer-social h3 {
+    font-size: 18px;
+    margin-bottom: 22px;
+    color: #ffffff;
+}
+
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    color: #D5E8E8;
+    font-size: 14px;
+}
+
+.footer-contact i {
+    color: #E9C46A;
+    width: 18px;
+}
+
+.footer-contact a {
+    color: #D5E8E8;
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    color: #E9C46A;
+}
+
+.social-icons {
+    display: flex;
+    gap: 14px;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.12);
+    border-radius: 50%;
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #E9C46A;
+    color: #123B46;
+    transform: translateY(-4px);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.footer-bottom p {
+    color: #D5E8E8;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .site-footer {
+        padding: 40px 6% 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand h2 {
+        font-size: 22px;
+    }
+}
