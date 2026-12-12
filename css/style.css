@@ -1586,3 +1586,97 @@ grid-template-columns:1fr;
         font-size: 22px;
     }
 }
+
+
+/* Standardized footer used across all website pages */
+.site-footer {
+    background: #123B46;
+    color: #ffffff;
+    padding: 48px 7% 0;
+    margin-top: 50px;
+}
+.site-footer .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 0.7fr;
+    gap: 48px;
+    padding-bottom: 38px;
+}
+.site-footer .footer-brand h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin: 0 0 8px;
+    color: #ffffff;
+}
+.site-footer .footer-brand h4 {
+    color: #E9C46A;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0;
+}
+.site-footer .footer-contact h3,
+.site-footer .footer-social h3 {
+    font-size: 18px;
+    margin: 0 0 20px;
+    color: #ffffff;
+}
+.site-footer .footer-contact p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 15px;
+    color: #D5E8E8;
+    font-size: 14px;
+}
+.site-footer .footer-contact i {
+    color: #E9C46A;
+    width: 18px;
+}
+.site-footer .footer-contact a {
+    color: #D5E8E8;
+    text-decoration: none;
+}
+.site-footer .footer-contact a:hover {
+    color: #E9C46A;
+}
+.site-footer .social-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.site-footer .social-icons a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.12);
+    border-radius: 50%;
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.site-footer .social-icons a:hover {
+    background: #E9C46A;
+    color: #123B46;
+    transform: translateY(-3px);
+}
+.site-footer .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    padding: 18px 10px;
+}
+.site-footer .footer-bottom p {
+    color: #D5E8E8;
+    font-size: 13px;
+    margin: 0;
+}
+@media (max-width: 768px) {
+    .site-footer { padding: 38px 6% 0; }
+    .site-footer .footer-container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .site-footer .footer-brand h2 { font-size: 22px; }
+}
