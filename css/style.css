@@ -1747,3 +1747,177 @@ grid-template-columns:1fr;
   .site-footer .footer-brand h2 { font-size: 19px; }
   .site-footer .footer-contact-item { font-size: 12px; }
 }
+
+
+/* ==========================================================
+   EXACT FOOTER BANNER PROVIDED BY RICHA WORLD TRAVELS
+   Desktop uses the supplied artwork; mobile uses readable text.
+========================================================== */
+
+.site-footer.footer-banner {
+    display: block;
+    width: 100%;
+    margin: 35px 0 0;
+    padding: 0;
+    background: #06465d;
+    overflow: hidden;
+    line-height: 1;
+}
+
+.footer-banner-desktop {
+    position: relative;
+    width: 100%;
+    line-height: 0;
+}
+
+.footer-banner-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+.footer-hotspot {
+    position: absolute;
+    display: block;
+    z-index: 2;
+    border-radius: 4px;
+    background: transparent;
+}
+
+.footer-hotspot:focus-visible {
+    outline: 3px solid #f4cf65;
+    outline-offset: 2px;
+}
+
+.footer-phone-link {
+    left: 21.5%;
+    top: 43%;
+    width: 16.5%;
+    height: 29%;
+}
+
+.footer-email-link {
+    left: 38.5%;
+    top: 43%;
+    width: 21.5%;
+    height: 29%;
+}
+
+.footer-banner-mobile {
+    display: none;
+}
+
+@media (max-width: 700px) {
+    .site-footer.footer-banner {
+        margin-top: 25px;
+    }
+
+    .footer-banner-desktop {
+        display: none;
+    }
+
+    .footer-banner-mobile {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 25px 16px 0;
+        text-align: center;
+        color: #ffffff;
+        background:
+            radial-gradient(ellipse at 8% 10%, rgba(27, 116, 145, .55), transparent 42%),
+            radial-gradient(ellipse at 92% 90%, rgba(14, 92, 119, .6), transparent 42%),
+            linear-gradient(120deg, #06364b, #07516a 52%, #06364b);
+        position: relative;
+    }
+
+    .footer-mobile-brand h2 {
+        margin: 0 0 4px;
+        color: #ffffff;
+        font-family: 'Playfair Display', Georgia, serif;
+        font-size: clamp(20px, 5.5vw, 25px);
+        line-height: 1.25;
+        letter-spacing: .7px;
+        font-weight: 700;
+    }
+
+    .footer-mobile-brand p {
+        margin: 0;
+        color: #f4cf65;
+        font-family: 'Playfair Display', Georgia, serif;
+        font-size: 16px;
+        line-height: 1.4;
+        font-style: italic;
+    }
+
+    .footer-mobile-details {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 13px;
+        padding: 21px 0 17px;
+    }
+
+    .footer-mobile-details a,
+    .footer-mobile-details div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        color: #ffffff;
+        text-decoration: none;
+        font-family: 'Poppins', Arial, sans-serif;
+        font-size: 13px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-mobile-details i {
+        color: #f4cf65;
+        font-size: 17px;
+        flex: 0 0 18px;
+    }
+
+    .footer-mobile-social {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 0 0 19px;
+        color: #ffffff;
+        font-family: 'Poppins', Arial, sans-serif;
+        font-size: 13px;
+    }
+
+    .footer-mobile-social-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        color: #ffffff;
+        font-size: 16px;
+    }
+
+    .footer-mobile-social-icon.instagram {
+        background: #d94b91;
+    }
+
+    .footer-mobile-social-icon.facebook {
+        background: #2874d0;
+    }
+
+    .footer-mobile-social-icon.youtube {
+        background: #e33131;
+    }
+
+    .footer-mobile-copyright {
+        border-top: 1px solid rgba(244, 207, 101, .9);
+        padding: 12px 5px 13px;
+        color: #ffffff;
+        font-family: 'Poppins', Arial, sans-serif;
+        font-size: 11px;
+        line-height: 1.5;
+    }
+}
