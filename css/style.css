@@ -1748,176 +1748,128 @@ grid-template-columns:1fr;
   .site-footer .footer-contact-item { font-size: 12px; }
 }
 
-
-/* ==========================================================
-   EXACT FOOTER BANNER PROVIDED BY RICHA WORLD TRAVELS
-   Desktop uses the supplied artwork; mobile uses readable text.
-========================================================== */
-
-.site-footer.footer-banner {
-    display: block;
-    width: 100%;
-    margin: 35px 0 0;
-    padding: 0;
-    background: #06465d;
-    overflow: hidden;
-    line-height: 1;
+/* ======================================================
+   HOMEPAGE REDESIGN - OPTION 1 (COMPACT TROPICAL LUXURY)
+   Scoped to the homepage so the remaining pages are unchanged.
+====================================================== */
+.home-redesign { background:#f7fbfd; color:#123b58; }
+.home-redesign .home-header { position:relative; top:auto; left:auto; background:linear-gradient(100deg,#063b56,#075675); border-bottom:2px solid #e9c46a; box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.home-redesign .home-nav { min-height:76px; height:auto; display:flex; gap:22px; }
+.home-brand { display:flex; align-items:center; gap:13px; color:#fff; min-width:315px; }
+.home-brand .brand-mark { width:52px; height:52px; border:2px solid #e9c46a; border-radius:50%; display:flex; align-items:center; justify-content:center; position:relative; color:#f4ca61; font-size:30px; flex-shrink:0; }
+.home-brand .brand-plane { position:absolute; font-size:16px; right:-8px; top:8px; transform:rotate(-15deg); color:#f4ca61; }
+.home-brand .brand-copy { display:flex; flex-direction:column; line-height:1.15; }
+.home-brand strong { font:700 20px 'Playfair Display',serif; letter-spacing:.2px; white-space:nowrap; }
+.home-brand em { color:#f4ca61; font:italic 600 14px 'Playfair Display',serif; text-align:center; margin-top:4px; }
+.home-nav-links { display:flex; align-items:center; justify-content:center; gap:clamp(14px,2.2vw,32px); margin-left:auto; }
+.home-nav-links a { color:#fff; font-size:14px; font-weight:600; padding:8px 0; border-bottom:2px solid transparent; }
+.home-nav-links a:hover,.home-nav-links a.active { color:#ffd36d; border-color:#ffd36d; }
+.home-plan-button { display:inline-flex; align-items:center; gap:9px; white-space:nowrap; background:linear-gradient(135deg,#ffdc7c,#efb83e); color:#092f45; padding:12px 19px; border-radius:11px; font-size:14px; font-weight:700; box-shadow:0 4px 12px rgba(0,0,0,.13); }
+.home-menu-toggle { display:none; border:0; background:transparent; color:#fff; font-size:25px; cursor:pointer; }
+.home-hero { min-height:365px; height:clamp(365px,34vw,455px); padding:0; position:relative; overflow:hidden; }
+.home-hero-image { position:absolute; inset:0; background-image:url('../images/hero/hero1.jpg'); background-size:cover; background-position:center 55%; transform:scale(1.01); }
+.home-hero-shade { position:absolute; inset:0; background:linear-gradient(90deg,rgba(2,34,52,.76) 0%,rgba(3,48,67,.52) 42%,rgba(3,48,67,.08) 76%,rgba(3,48,67,.03) 100%); }
+.home-hero-inner { position:relative; z-index:1; height:100%; display:grid; grid-template-columns:1fr 1fr; align-items:center; }
+.home-hero-copy { color:#fff; padding:24px 0 24px 6%; max-width:650px; }
+.home-established { display:inline-flex; align-items:center; gap:8px; color:#ffe09a; background:rgba(4,52,73,.58); border:1px solid rgba(244,202,97,.7); border-radius:30px; padding:7px 15px; font-size:13px; font-weight:600; margin-bottom:13px; }
+.home-kicker { font:italic 600 clamp(27px,3vw,43px) 'Playfair Display',serif; color:#ffd36d; line-height:1.12; }
+.home-hero-copy h1 { color:#fff; font:700 clamp(48px,5.2vw,76px)/1.02 'Playfair Display',serif; letter-spacing:-1.5px; margin:0 0 11px; }
+.home-gold-rule { display:block; width:175px; height:3px; background:linear-gradient(90deg,#f4c65b,transparent); margin:13px 0 14px; }
+.home-services-line { color:#fff; font-size:clamp(14px,1.4vw,19px); line-height:1.55; font-weight:500; margin:0 0 20px; }
+.home-services-line b { color:#ffd36d; padding:0 3px; }
+.home-explore-button { display:inline-flex; align-items:center; gap:13px; border:2px solid #f4c65b; color:#ffdc7c; border-radius:30px; padding:10px 19px; font-weight:600; background:rgba(3,51,72,.38); }
+.home-explore-button:hover { background:#f4c65b; color:#073b55; }
+.home-hero-reserved { min-height:1px; height:100%; }
+.home-service-strip { padding:17px 0; background:#fff; border-bottom:1px solid #e1eaf0; }
+.home-service-items { display:grid; grid-template-columns:repeat(4,1fr); align-items:center; }
+.home-service-items>div { display:flex; justify-content:center; align-items:center; gap:15px; min-height:48px; color:#073f60; border-right:1px solid #e9bd55; }
+.home-service-items>div:last-child { border-right:0; }
+.home-service-items i { font-size:31px; color:#075477; }
+.home-service-items span { font-size:15px; font-weight:600; line-height:1.25; }
+.home-destinations { padding:17px 0 22px; background:linear-gradient(180deg,#f6fbff,#fff); }
+.home-section-heading { display:flex; align-items:center; justify-content:center; gap:17px; margin-bottom:14px; }
+.home-section-heading span { height:2px; width:min(13vw,130px); background:linear-gradient(90deg,transparent,#e9bd55); }
+.home-section-heading span:last-child { transform:rotate(180deg); }
+.home-section-heading h2 { color:#073e60; font:700 clamp(24px,2.2vw,32px) 'Playfair Display',serif; text-align:center; white-space:nowrap; }
+.home-destination-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px; }
+.home-destination-card { position:relative; height:clamp(130px,12vw,178px); overflow:hidden; border-radius:12px; box-shadow:0 5px 16px rgba(10,53,76,.12); background:#dceaf0; }
+.home-destination-card img { width:100%; height:100%; object-fit:cover; transition:transform .45s ease; }
+.home-destination-card:hover img { transform:scale(1.045); }
+.home-destination-card:after { content:""; position:absolute; inset:35% 0 0; background:linear-gradient(transparent,rgba(0,25,42,.78)); }
+.home-destination-name { position:absolute; z-index:1; bottom:12px; left:15px; color:#fff; font-weight:700; font-size:17px; text-shadow:0 1px 4px rgba(0,0,0,.35); }
+.home-destination-name i { color:#ffd36d; margin-right:5px; }
+.home-partners { padding:17px 0 21px; background:#fff; border-top:1px solid #e6edf1; }
+.home-partner-heading { text-align:center; margin-bottom:12px; }
+.home-partner-heading span { color:#0c8190; font-size:10px; font-weight:700; letter-spacing:2px; }
+.home-partner-heading h2 { color:#123e5d; font:700 23px 'Playfair Display',serif; margin-top:1px; }
+.home-partner-logos { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:16px; align-items:center; }
+.home-partner-logos>div { height:60px; display:flex; align-items:center; justify-content:center; padding:5px 10px; }
+.home-partner-logos img { max-width:100%; max-height:54px; width:auto; height:auto; object-fit:contain; }
+.home-image-footer { position:relative; width:100%; line-height:0; overflow:hidden; background:#063c55; }
+.home-image-footer>img { width:100%; height:auto; display:block; }
+.footer-hotspot { position:absolute; display:block; z-index:2; }
+.footer-phone { left:21.5%; top:44%; width:15%; height:22%; }
+.footer-email { left:38%; top:44%; width:22%; height:22%; }
+.footer-instagram { left:86.5%; top:61%; width:3%; height:17%; }
+.footer-facebook { left:90.3%; top:61%; width:3%; height:17%; }
+.footer-youtube { left:94.1%; top:61%; width:3%; height:17%; }
+.home-redesign .whatsapp { z-index:1000; }
+@media(max-width:1050px) {
+ .home-brand { min-width:260px; }
+ .home-brand strong { font-size:17px; }
+ .home-nav-links { gap:14px; }
+ .home-nav-links a { font-size:13px; }
+ .home-plan-button { padding:10px 13px; font-size:13px; }
 }
-
-.footer-banner-desktop {
-    position: relative;
-    width: 100%;
-    line-height: 0;
+@media(max-width:820px) {
+ .home-redesign .home-nav { min-height:70px; }
+ .home-menu-toggle { display:block; margin-left:auto; order:3; }
+ .home-plan-button { margin-left:auto; order:2; }
+ .home-nav-links { display:none; position:absolute; top:70px; left:0; right:0; padding:14px 5% 18px; background:#06435f; flex-direction:column; align-items:stretch; gap:4px; box-shadow:0 12px 18px rgba(0,0,0,.18); }
+ .home-nav-links.is-open { display:flex; }
+ .home-nav-links a { padding:9px 4px; }
+ .home-hero { height:380px; min-height:380px; }
+ .home-hero-inner { grid-template-columns:1fr .45fr; }
+ .home-hero-copy { padding-left:2%; }
+ .home-destination-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .home-destination-card { height:170px; }
+ .home-partner-logos { grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+ .home-partner-logos>div { height:56px; }
 }
-
-.footer-banner-image {
-    display: block;
-    width: 100%;
-    height: auto;
-    margin: 0;
-}
-
-.footer-hotspot {
-    position: absolute;
-    display: block;
-    z-index: 2;
-    border-radius: 4px;
-    background: transparent;
-}
-
-.footer-hotspot:focus-visible {
-    outline: 3px solid #f4cf65;
-    outline-offset: 2px;
-}
-
-.footer-phone-link {
-    left: 21.5%;
-    top: 43%;
-    width: 16.5%;
-    height: 29%;
-}
-
-.footer-email-link {
-    left: 38.5%;
-    top: 43%;
-    width: 21.5%;
-    height: 29%;
-}
-
-.footer-banner-mobile {
-    display: none;
-}
-
-@media (max-width: 700px) {
-    .site-footer.footer-banner {
-        margin-top: 25px;
-    }
-
-    .footer-banner-desktop {
-        display: none;
-    }
-
-    .footer-banner-mobile {
-        display: block;
-        width: 100%;
-        box-sizing: border-box;
-        padding: 25px 16px 0;
-        text-align: center;
-        color: #ffffff;
-        background:
-            radial-gradient(ellipse at 8% 10%, rgba(27, 116, 145, .55), transparent 42%),
-            radial-gradient(ellipse at 92% 90%, rgba(14, 92, 119, .6), transparent 42%),
-            linear-gradient(120deg, #06364b, #07516a 52%, #06364b);
-        position: relative;
-    }
-
-    .footer-mobile-brand h2 {
-        margin: 0 0 4px;
-        color: #ffffff;
-        font-family: 'Playfair Display', Georgia, serif;
-        font-size: clamp(20px, 5.5vw, 25px);
-        line-height: 1.25;
-        letter-spacing: .7px;
-        font-weight: 700;
-    }
-
-    .footer-mobile-brand p {
-        margin: 0;
-        color: #f4cf65;
-        font-family: 'Playfair Display', Georgia, serif;
-        font-size: 16px;
-        line-height: 1.4;
-        font-style: italic;
-    }
-
-    .footer-mobile-details {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 13px;
-        padding: 21px 0 17px;
-    }
-
-    .footer-mobile-details a,
-    .footer-mobile-details div {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        color: #ffffff;
-        text-decoration: none;
-        font-family: 'Poppins', Arial, sans-serif;
-        font-size: 13px;
-        line-height: 1.5;
-        overflow-wrap: anywhere;
-    }
-
-    .footer-mobile-details i {
-        color: #f4cf65;
-        font-size: 17px;
-        flex: 0 0 18px;
-    }
-
-    .footer-mobile-social {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 12px;
-        padding: 0 0 19px;
-        color: #ffffff;
-        font-family: 'Poppins', Arial, sans-serif;
-        font-size: 13px;
-    }
-
-    .footer-mobile-social-icon {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 32px;
-        height: 32px;
-        border-radius: 50%;
-        color: #ffffff;
-        font-size: 16px;
-    }
-
-    .footer-mobile-social-icon.instagram {
-        background: #d94b91;
-    }
-
-    .footer-mobile-social-icon.facebook {
-        background: #2874d0;
-    }
-
-    .footer-mobile-social-icon.youtube {
-        background: #e33131;
-    }
-
-    .footer-mobile-copyright {
-        border-top: 1px solid rgba(244, 207, 101, .9);
-        padding: 12px 5px 13px;
-        color: #ffffff;
-        font-family: 'Poppins', Arial, sans-serif;
-        font-size: 11px;
-        line-height: 1.5;
-    }
+@media(max-width:560px) {
+ .home-redesign .container { width:92%; }
+ .home-brand { min-width:0; gap:9px; }
+ .home-brand .brand-mark { width:42px; height:42px; font-size:24px; }
+ .home-brand strong { font-size:14px; }
+ .home-brand em { font-size:11px; }
+ .home-plan-button { padding:9px 10px; font-size:11px; gap:5px; }
+ .home-menu-toggle { font-size:22px; }
+ .home-hero { height:365px; min-height:365px; }
+ .home-hero-image { background-position:58% center; }
+ .home-hero-shade { background:linear-gradient(90deg,rgba(2,34,52,.78),rgba(3,48,67,.45)); }
+ .home-hero-inner { display:block; }
+ .home-hero-copy { padding:34px 0 20px; max-width:100%; }
+ .home-kicker { font-size:30px; }
+ .home-hero-copy h1 { font-size:49px; }
+ .home-services-line { font-size:14px; }
+ .home-established { font-size:11px; padding:6px 11px; }
+ .home-service-strip { padding:12px 0; }
+ .home-service-items { grid-template-columns:repeat(2,1fr); row-gap:12px; }
+ .home-service-items>div { justify-content:flex-start; padding-left:10%; border-right:0; min-height:42px; }
+ .home-service-items i { font-size:25px; }
+ .home-service-items span { font-size:13px; }
+ .home-section-heading { gap:8px; }
+ .home-section-heading h2 { font-size:22px; }
+ .home-section-heading span { width:28px; }
+ .home-destination-grid { gap:10px; }
+ .home-destination-card { height:125px; border-radius:9px; }
+ .home-destination-name { font-size:14px; bottom:8px; left:9px; }
+ .home-partner-heading h2 { font-size:21px; }
+ .home-partner-logos { grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; }
+ .home-partner-logos>div { height:50px; padding:4px; }
+ .footer-phone { left:20%; top:44%; width:17%; height:22%; }
+ .footer-email { left:37%; top:44%; width:26%; height:22%; }
+ .footer-instagram { left:86%; top:61%; width:4%; height:17%; }
+ .footer-facebook { left:90%; top:61%; width:4%; height:17%; }
+ .footer-youtube { left:94%; top:61%; width:4%; height:17%; }
 }
