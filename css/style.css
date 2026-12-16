@@ -1798,15 +1798,86 @@ grid-template-columns:1fr;
 .home-destination-card:after { content:""; position:absolute; inset:35% 0 0; background:linear-gradient(transparent,rgba(0,25,42,.78)); }
 .home-destination-name { position:absolute; z-index:1; bottom:12px; left:15px; color:#fff; font-weight:700; font-size:17px; text-shadow:0 1px 4px rgba(0,0,0,.35); }
 .home-destination-name i { color:#ffd36d; margin-right:5px; }
-.home-partners { padding:17px 0 21px; background:#fff; border-top:1px solid #e6edf1; }
-.home-partner-heading { text-align:center; margin-bottom:12px; }
-.home-partner-heading span { color:#0c8190; font-size:10px; font-weight:700; letter-spacing:2px; }
-.home-partner-heading h2 { color:#123e5d; font:700 23px 'Playfair Display',serif; margin-top:1px; }
-.home-partner-logos { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:16px; align-items:center; }
-.home-partner-logos>div { height:60px; display:flex; align-items:center; justify-content:center; padding:5px 10px; }
-.home-partner-logos img { max-width:100%; max-height:54px; width:auto; height:auto; object-fit:contain; }
-.home-image-footer { position:relative; width:100%; line-height:0; overflow:hidden; background:#063c55; }
-.home-image-footer>img { width:100%; height:auto; display:block; }
+/* Harmonized Partner Section & Clear Logo Badges */
+.home-partners {
+  padding: 36px 0 42px;
+  background: linear-gradient(180deg, #ffffff 0%, #eef6fa 100%);
+  border-top: 1px solid #dce8ef;
+}
+.home-partner-heading {
+  text-align: center;
+  margin-bottom: 22px;
+}
+.home-partner-heading span {
+  color: #075675;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+}
+.home-partner-heading h2 {
+  color: #063b56;
+  font: 700 26px 'Playfair Display', serif;
+  margin-top: 3px;
+}
+.home-partner-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+.home-partner-logos > div {
+  flex: 1 1 155px;
+  max-width: 195px;
+  height: 86px;
+  background: #ffffff;
+  border: 1px solid #dce8ef;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(6, 59, 86, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.home-partner-logos > div:hover {
+  transform: translateY(-3px);
+  border-color: #e9c46a;
+  box-shadow: 0 10px 22px rgba(6, 59, 86, 0.12);
+}
+.home-partner-logos img {
+  max-width: 100%;
+  max-height: 62px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: contrast(1.05);
+}
+
+/* Match Slim Footer Palette & Narrow Height to Homepage Header */
+.home-redesign .site-footer {
+  margin-top: 0;
+  padding: 18px 5% 0;
+  border-top: 2px solid #e9c46a;
+  background: linear-gradient(100deg, #063b56, #075675);
+}
+.home-redesign .site-footer .footer-brand {
+  margin-bottom: 8px;
+}
+.home-redesign .site-footer .footer-brand h2 {
+  font-size: 22px;
+}
+.home-redesign .site-footer .footer-brand h4 {
+  font-size: 14px;
+  color: #f4ca61;
+}
+.home-redesign .site-footer .footer-contact-row {
+  padding: 6px 0 12px;
+  gap: 10px 22px;
+}
+.home-redesign .site-footer .footer-bottom {
+  padding: 8px 8px 9px;
+  border-top: 1px solid rgba(233, 196, 106, 0.45);
+}
 .footer-hotspot { position:absolute; display:block; z-index:2; }
 .footer-phone { left:21.5%; top:44%; width:15%; height:22%; }
 .footer-email { left:38%; top:44%; width:22%; height:22%; }
