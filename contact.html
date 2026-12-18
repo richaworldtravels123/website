@@ -1,492 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Contact Us | Richa World Travels</title>
-
-<link rel="stylesheet" href="css/style.css">
-
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Richa World Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-<header>
-
-<div class="container nav-container">
-
-<a href="index.html" class="logo">
-
-<h2>Richa World Travels</h2>
-
-<span>Luxury Travel</span>
-
-</a>
-
-<nav>
-
-<ul>
-
-<li><a href="index.html">Home</a></li>
-
-<li><a href="about.html">About</a></li>
-
-<li><a href="destinations.html">Destinations</a></li>
-
-<li><a href="packages.html">Packages</a></li>
-
-<li><a href="services.html">Services</a></li>
-
-<li><a href="gallery.html">Gallery</a></li>
-
-<li><a class="active" href="contact.html">Contact</a></li>
-
-</ul>
-
-</nav>
-
-<div class="mobile-toggle">
-
-<i class="fas fa-bars"></i>
-
-</div>
-
-</div>
-
+<header class="site-header">
+  <div class="container nav-container">
+    <a class="site-brand" href="index.html" aria-label="Richa World Travels home">
+      <span class="brand-mark"><i class="fa-solid fa-earth-asia"></i><i class="fa-solid fa-plane brand-plane"></i></span>
+      <span class="brand-copy"><strong>RICHA WORLD TRAVELS</strong><em>Luxury Holidays Worldwide</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+    <a class="plan-button" href="contact.html"><i class="fa-solid fa-plane"></i> Plan My Trip</a>
+  </div>
 </header>
-
-<section class="page-banner">
-
-<div class="banner-overlay"></div>
-
-<div class="container">
-
-<div class="banner-content">
-
-<h1>Contact Us</h1>
-
-<p>
-
-We'd love to help you plan your next unforgettable holiday.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
 <main>
-
-<!-- =========================================================
-CONTACT SECTION
-========================================================== -->
-
-<section class="contact-section">
-
-<div class="container">
-
-<div class="section-title">
-
-<span>GET IN TOUCH</span>
-
-<h2>Let's Plan Your Dream Holiday</h2>
-
-<p>
-
-Fill in the enquiry form below and our travel experts will contact you shortly.
-
-</p>
-
-</div>
-
-<div class="contact-grid">
-
-<div class="contact-form">
-
-<form>
-
-<div class="form-group">
-
-<input type="text" placeholder="Full Name" required>
-
-</div>
-
-<div class="form-group">
-
-<input type="email" placeholder="Email Address" required>
-
-</div>
-
-<div class="form-group">
-
-<input type="tel" placeholder="Mobile Number" required>
-
-</div>
-
-<div class="form-group">
-
-<select>
-
-<option>Select Destination</option>
-
-<option>Dubai</option>
-
-<option>Bali</option>
-
-<option>Thailand</option>
-
-<option>Singapore</option>
-
-<option>Maldives</option>
-
-<option>Europe</option>
-
-<option>Kashmir</option>
-
-<option>Goa</option>
-
-<option>Kerala</option>
-
-<option>Customized Tour</option>
-
-</select>
-
-</div>
-
-<div class="form-group">
-
-<input type="date">
-
-</div>
-
-<div class="form-group">
-
-<input type="number" placeholder="Number of Travellers">
-
-</div>
-
-<div class="form-group">
-
-<textarea rows="6" placeholder="Tell us about your travel requirements..."></textarea>
-
-</div>
-
-<button type="submit" class="btn-primary">
-
-Send Enquiry
-
-</button>
-
-</form>
-
-</div>
-
-<div class="contact-info">
-
-<div class="info-box">
-
-<i class="fas fa-phone"></i>
-
-<h3>Call Us</h3>
-
-<p>+91-96729-99697</p>
-
-</div>
-
-<div class="info-box">
-
-<i class="fas fa-envelope"></i>
-
-<h3>Email</h3>
-
-<p>info@richaworldtravels.in</p>
-
-</div>
-
-<div class="info-box">
-
-<i class="fas fa-location-dot"></i>
-
-<h3>Office</h3>
-
-<p>Rajasthan, India</p>
-
-</div>
-
-<div class="info-box">
-
-<i class="fab fa-whatsapp"></i>
-
-<h3>WhatsApp</h3>
-
-<p>Chat with us for instant assistance.</p>
-
-<a href="https://wa.me/919672999697" class="btn-primary">
-
-Chat Now
-
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================================================
-GOOGLE MAP
-========================================================== -->
-
-<section class="map-section">
-
-<div class="container">
-
-<div class="section-title">
-
-<span>OUR LOCATION</span>
-
-<h2>Visit Our Office</h2>
-
-<p>
-
-Meet our travel experts to plan your next unforgettable holiday.
-
-</p>
-
-</div>
-
-<div class="map-box">
-
-<iframe
-src="https://www.google.com/maps?q=Jaipur,Rajasthan&output=embed"
-width="100%"
-height="450"
-style="border:0;"
-allowfullscreen=""
-loading="lazy">
-</iframe>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================================================
-BUSINESS HOURS
-========================================================== -->
-
-<section class="business-hours">
-
-<div class="container">
-
-<div class="section-title">
-
-<span>BUSINESS HOURS</span>
-
-<h2>We're Here To Help</h2>
-
-</div>
-
-<div class="hours-grid">
-
-<div class="hour-card">
-
-<h3>Monday - Saturday</h3>
-
-<p>09:30 AM - 07:00 PM</p>
-
-</div>
-
-<div class="hour-card">
-
-<h3>Sunday</h3>
-
-<p>By Prior Appointment</p>
-
-</div>
-
-<div class="hour-card">
-
-<h3>WhatsApp Support</h3>
-
-<p>Available Daily</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================================================
-FREQUENTLY ASKED QUESTIONS
-========================================================== -->
-
-<section class="faq">
-
-<div class="container">
-
-<div class="section-title">
-
-<span>FAQ</span>
-
-<h2>Frequently Asked Questions</h2>
-
-</div>
-
-<div class="faq-item">
-
-<h3>Do you provide customized holiday packages?</h3>
-
-<p>
-
-Yes. Every package can be customized according to your budget, travel dates and preferences.
-
-</p>
-
-</div>
-
-<div class="faq-item">
-
-<h3>Can you assist with visa applications?</h3>
-
-<p>
-
-Yes. We provide complete visa guidance and documentation assistance for many destinations.
-
-</p>
-
-</div>
-
-<div class="faq-item">
-
-<h3>Do you provide travel insurance?</h3>
-
-<p>
-
-Yes. Travel insurance can be included with your holiday package.
-
-</p>
-
-</div>
-
-<div class="faq-item">
-
-<h3>Can I book flights and hotels separately?</h3>
-
-<p>
-
-Absolutely. We offer standalone flight bookings, hotel reservations and many other travel services.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================================================
-CALL TO ACTION
-========================================================== -->
-
-<section class="newsletter">
-
-<div class="container newsletter-box">
-
-<div>
-
-<h2>Let's Start Planning Your Journey</h2>
-
-<p>
-
-Contact us today for a personalized quotation and expert travel advice.
-
-</p>
-
-</div>
-
-<div>
-
-<a href="https://wa.me/919672999697" class="btn-primary">
-
-WhatsApp Us
-
-</a>
-
-</div>
-
-</div>
-
-</section>
-
+  <section class="page-banner">
+    <div class="container"><h1>Contact Us</h1><p>Tell us about your trip and our team will get back to you promptly.</p></div>
+  </section>
+  <section class="contact-section">
+    <div class="container">
+      <div class="section-title"><span>GET IN TOUCH</span><h2>Holiday Enquiry Form</h2><p>Submitting opens WhatsApp with your trip details pre-filled for fast assistance.</p></div>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <form id="enquiryForm">
+            <div class="form-row-2">
+              <div class="form-group"><label for="eqName">Name *</label><input id="eqName" type="text" placeholder="Your full name" required></div>
+              <div class="form-group"><label for="eqPhone">Contact Number *</label><input id="eqPhone" type="tel" placeholder="+91 98XXX XXXXX" required></div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group"><label for="eqDestination">Destination *</label><input id="eqDestination" type="text" placeholder="e.g., Dubai, Bali, Maldives, Rajasthan" required></div>
+              <div class="form-group"><label for="eqPurpose">Purpose *</label><select id="eqPurpose" required><option value="">Select Purpose</option><option value="Family Holiday">Family Holiday</option><option value="Honeymoon">Honeymoon</option><option value="Group Tour">Group Tour</option><option value="Corporate Travel">Corporate Travel</option><option value="Flights / Hotels / Visa Only">Flights / Hotels / Visa Only</option></select></div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group"><label for="eqTravelers">Number of Travelers</label><input id="eqTravelers" type="number" min="1" placeholder="e.g., 2"></div>
+              <div class="form-group"><label for="eqNights">Number of Nights</label><input id="eqNights" type="number" min="1" placeholder="e.g., 5"></div>
+            </div>
+            <div class="form-group"><label for="eqRequests">Any Special Requests</label><textarea id="eqRequests" rows="5" placeholder="Hotel category, flight preferences, anniversaries, dietary notes..."></textarea></div>
+            <button type="submit" class="btn-primary"><i class="fa-brands fa-whatsapp"></i> Send Enquiry on WhatsApp</button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <div class="info-box"><i class="fa-solid fa-phone"></i><h3>Phone</h3><p><a href="tel:+919672999697">+91 96729 99697</a></p></div>
+          <div class="info-box"><i class="fa-solid fa-envelope"></i><h3>Email</h3><p><a href="mailto:tinu.umesh@gmail.com">tinu.umesh@gmail.com</a></p></div>
+          <div class="info-box"><i class="fa-solid fa-location-dot"></i><h3>Office</h3><p>Rajasthan, India</p></div>
+          <div class="info-box"><i class="fa-brands fa-whatsapp"></i><h3>Direct WhatsApp</h3><p>Instant support for bookings &amp; quotes.</p><a href="https://wa.me/919672999697" target="_blank" rel="noopener" class="btn-primary" style="margin-top:10px">Chat on WhatsApp</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-
-<!-- =========================================================
-FOOTER
-========================================================== -->
-
-
-
-<!-- =========================================================
-FLOATING WHATSAPP
-========================================================== -->
-
-<a href="https://wa.me/919672999697" class="whatsapp" target="_blank">
-
-<i class="fab fa-whatsapp"></i>
-
-</a>
-
-<!-- =========================================================
-BACK TO TOP
-========================================================== -->
-
-<button id="topBtn">
-
-<i class="fas fa-arrow-up"></i>
-
-</button>
-
-<script src="js/script.js"></script>
-
-<footer class="site-footer">
+<footer class="site-footer" aria-label="Richa World Travels contact information">
   <div class="footer-brand">
     <h2>RICHA WORLD TRAVELS</h2>
     <h4>Luxury Holidays Worldwide</h4>
   </div>
-
   <div class="footer-contact-row">
-    <a class="footer-contact-item" href="tel:+919672999697"><i class="fas fa-phone"></i><span>+91 96729 99697</span></a>
-    <a class="footer-contact-item" href="mailto:tinu.umesh@gmail.com"><i class="fas fa-envelope"></i><span>tinu.umesh@gmail.com</span></a>
-    <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Rajasthan, India</span></div>
+    <a class="footer-contact-item" href="tel:+919672999697"><i class="fa-solid fa-phone"></i> +91 96729 99697</a>
+    <a class="footer-contact-item" href="mailto:tinu.umesh@gmail.com"><i class="fa-solid fa-envelope"></i> tinu.umesh@gmail.com</a>
+    <span class="footer-contact-item"><i class="fa-solid fa-location-dot"></i> Rajasthan, India</span>
     <div class="footer-social">
-      <span class="footer-social-label">Follow Us:</span>
-      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-      <a href="https://wa.me/919672999697" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <span>Follow Us:</span>
+      <a href="#" aria-label="Instagram (link to be added later)"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook (link to be added later)"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="YouTube (link to be added later)"><i class="fa-brands fa-youtube"></i></a>
     </div>
   </div>
-
   <div class="footer-bottom">
-    <p>© 2026 Richa World Travels. All Rights Reserved.</p>
+    <p>&copy; 2026 Richa World Travels. All Rights Reserved.</p>
   </div>
 </footer>
+<a href="https://wa.me/919672999697" target="_blank" rel="noopener" class="whatsapp" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button id="topBtn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="js/script.js"></script>
 </body>
-
 </html>

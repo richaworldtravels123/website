@@ -1,225 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Destinations | Richa World Travels</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <link rel="stylesheet" href="css/style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | Richa World Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-<header>
-
-    <div class="container nav-container">
-
-        <div class="logo">
-
-            <h2>Richa World Travels</h2>
-
-            <span>Luxury Holidays Worldwide</span>
-
-        </div>
-
-        <nav>
-
-            <ul>
-
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="about.html">About</a></li>
-
-                <li><a href="destinations.html" class="active">Destinations</a></li>
-
-                <li><a href="services.html">Services</a></li>
-
-                <li><a href="gallery.html">Gallery</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
-        </nav>
-
-    </div>
-
+<header class="site-header">
+  <div class="container nav-container">
+    <a class="site-brand" href="index.html" aria-label="Richa World Travels home">
+      <span class="brand-mark"><i class="fa-solid fa-earth-asia"></i><i class="fa-solid fa-plane brand-plane"></i></span>
+      <span class="brand-copy"><strong>RICHA WORLD TRAVELS</strong><em>Luxury Holidays Worldwide</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="destinations.html">Destinations</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="plan-button" href="contact.html"><i class="fa-solid fa-plane"></i> Plan My Trip</a>
+  </div>
 </header>
-
-<section class="destinations-page">
-
-<div class="container">
-
-<div class="section-title">
-
-<span>EXPLORE THE WORLD</span>
-
-<h2>Popular Destinations</h2>
-
-<p>
-Discover handpicked destinations carefully selected to create unforgettable holidays and extraordinary travel experiences.
-</p>
-
-</div>
-
-<div class="destination-grid">
-
-<div class="destination-card" data-place="bali">
-<img src="images/destinations/bali.jpg" alt="Bali">
-<div class="destination-overlay">
-<h3>Bali</h3>
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-</div>
-
-<div class="destination-card" data-place="maldives">
-<img src="images/destinations/maldives.jpg" alt="Maldives">
-<div class="destination-overlay">
-<h3>Maldives</h3>
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-</div>
-
-<div class="destination-card" data-place="mauritius">
-<img src="images/destinations/mauritius.jpg" alt="Mauritius">
-<div class="destination-overlay">
-<h3>Mauritius</h3>
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-</div>
-
-<div class="destination-card" data-place="lakshadweep">
-<img src="images/destinations/lakshadweep.jpg" alt="Lakshadweep">
-<div class="destination-overlay">
-<h3>Lakshadweep</h3>
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-</div>
-
-<div class="destination-card" data-place="dubai">
-<img src="images/destinations/dubai.jpg" alt="Dubai">
-<div class="destination-overlay">
-<h3>Dubai</h3>
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-</div>
-
-<div class="destination-card" data-place="thailand">
-<img src="images/destinations/thailand.jpg" alt="Thailand">
-<div class="destination-overlay">
-<h3>Thailand</h3>
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-</div>
-
-<div class="destination-card" data-place="andaman">
-<img src="images/destinations/andaman.jpg" alt="Andaman Islands">
-<div class="destination-overlay">
-<h3>Andaman Islands</h3>
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-</div>
-
-<div class="destination-card" data-place="kashmir">
-<img src="images/destinations/kashmir.jpg" alt="Kashmir">
-<div class="destination-overlay">
-<h3>Kashmir</h3>
-<i class="fa-solid fa-chevron-down"></i>
-</div>
-</div>
-
-</div>
-
-<div class="destination-details" id="destinationDetails">
-
-    <div class="details-left">
-
-        <h2 id="destinationTitle">
-            Select a Destination
-        </h2>
-
-        <h3>Overview</h3>
-
-        <p id="destinationDescription">
-
-            Click on any destination above to view complete travel information.
-
-        </p>
-
-        <h3>Best Time To Visit</h3>
-
-        <p id="bestTime">
-
-            --
-
-        </p>
-
-        <h3>Highlights</h3>
-
-        <ul id="highlights">
-
-            <li>Select a destination first.</li>
-
-        </ul>
-
+<main>
+  <section class="destinations-page">
+    <div class="container">
+      <div class="section-title"><span>EXPLORE THE WORLD</span><h2>Popular Destinations</h2><p>Select a destination below to preview highlights and travel windows.</p></div>
+      <div class="destination-grid">
+        <div class="destination-card active" data-place="dubai"><img src="images/destinations/dubai.jpg" alt="Dubai"><div class="destination-overlay"><h3>Dubai</h3><i class="fa-solid fa-chevron-down"></i></div></div>
+        <div class="destination-card" data-place="bali"><img src="images/destinations/bali.jpg" alt="Bali"><div class="destination-overlay"><h3>Bali</h3><i class="fa-solid fa-chevron-down"></i></div></div>
+        <div class="destination-card" data-place="maldives"><img src="images/destinations/maldives.jpg" alt="Maldives"><div class="destination-overlay"><h3>Maldives</h3><i class="fa-solid fa-chevron-down"></i></div></div>
+        <div class="destination-card" data-place="mauritius"><img src="images/destinations/mauritius.jpg" alt="Mauritius"><div class="destination-overlay"><h3>Mauritius</h3><i class="fa-solid fa-chevron-down"></i></div></div>
+      </div>
+      <div class="destination-details" id="destinationDetails">
+        <div class="details-left">
+          <h2 id="destinationTitle">Dubai</h2>
+          <h3>Overview</h3>
+          <p id="destinationDescription"></p>
+          <h3>Best Time To Visit</h3>
+          <p id="bestTime"></p>
+          <h3>Highlights</h3>
+          <ul id="highlights"></ul>
+        </div>
+        <div class="details-right">
+          <img id="gallery1" src="images/destinations/dubai.jpg" alt="Destination preview 1">
+          <img id="gallery2" src="images/hero/hero1.jpg" alt="Destination preview 2">
+          <img id="gallery3" src="images/hero/hero2.jpg" alt="Destination preview 3">
+          <img id="gallery4" src="images/hero/hero4.jpg" alt="Destination preview 4">
+        </div>
+      </div>
     </div>
-
-    <div class="details-right">
-
-        <img id="gallery1" src="images/destinations/bali.jpg" alt="">
-
-        <img id="gallery2" src="images/destinations/bali.jpg" alt="">
-
-        <img id="gallery3" src="images/destinations/bali.jpg" alt="">
-
-        <img id="gallery4" src="images/destinations/bali.jpg" alt="">
-
-    </div>
-
-</div>
-
-</div>
-
-</section>
-
-<script src="js/script.js"></script>
-
-<footer class="site-footer">
+  </section>
+</main>
+<footer class="site-footer" aria-label="Richa World Travels contact information">
   <div class="footer-brand">
     <h2>RICHA WORLD TRAVELS</h2>
     <h4>Luxury Holidays Worldwide</h4>
   </div>
-
   <div class="footer-contact-row">
-    <a class="footer-contact-item" href="tel:+919672999697"><i class="fas fa-phone"></i><span>+91 96729 99697</span></a>
-    <a class="footer-contact-item" href="mailto:tinu.umesh@gmail.com"><i class="fas fa-envelope"></i><span>tinu.umesh@gmail.com</span></a>
-    <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Rajasthan, India</span></div>
+    <a class="footer-contact-item" href="tel:+919672999697"><i class="fa-solid fa-phone"></i> +91 96729 99697</a>
+    <a class="footer-contact-item" href="mailto:tinu.umesh@gmail.com"><i class="fa-solid fa-envelope"></i> tinu.umesh@gmail.com</a>
+    <span class="footer-contact-item"><i class="fa-solid fa-location-dot"></i> Rajasthan, India</span>
     <div class="footer-social">
-      <span class="footer-social-label">Follow Us:</span>
-      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-      <a href="https://wa.me/919672999697" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <span>Follow Us:</span>
+      <a href="#" aria-label="Instagram (link to be added later)"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook (link to be added later)"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="YouTube (link to be added later)"><i class="fa-brands fa-youtube"></i></a>
     </div>
   </div>
-
   <div class="footer-bottom">
-    <p>© 2026 Richa World Travels. All Rights Reserved.</p>
+    <p>&copy; 2026 Richa World Travels. All Rights Reserved.</p>
   </div>
 </footer>
+<a href="https://wa.me/919672999697" target="_blank" rel="noopener" class="whatsapp" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button id="topBtn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="js/script.js"></script>
 </body>
-
 </html>

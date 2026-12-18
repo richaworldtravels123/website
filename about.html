@@ -1,349 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>About Us | Richa World Travels</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <link rel="stylesheet" href="css/style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Richa World Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-<!-- ================= HEADER ================= -->
-
-<header>
-
-    <div class="container nav-container">
-
-        <div class="logo">
-
-            <h2>Richa World Travels</h2>
-
-            <span>Luxury Holidays Worldwide</span>
-
-        </div>
-
-        <nav>
-
-            <ul>
-
-                <li><a href="index.html">Home</a></li>
-
-                <li><a href="about.html" class="active">About</a></li>
-
-                <li><a href="destinations.html">Destinations</a></li>
-
-                <li><a href="services.html">Services</a></li>
-
-                <li><a href="gallery.html">Gallery</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
-        </nav>
-
-    </div>
-
+<header class="site-header">
+  <div class="container nav-container">
+    <a class="site-brand" href="index.html" aria-label="Richa World Travels home">
+      <span class="brand-mark"><i class="fa-solid fa-earth-asia"></i><i class="fa-solid fa-plane brand-plane"></i></span>
+      <span class="brand-copy"><strong>RICHA WORLD TRAVELS</strong><em>Luxury Holidays Worldwide</em></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="plan-button" href="contact.html"><i class="fa-solid fa-plane"></i> Plan My Trip</a>
+  </div>
 </header>
-
-<!-- ================= HERO ================= -->
-
-<section class="about-hero">
-
-    <div class="overlay"></div>
-
-    <div class="container">
-
-        <div class="about-hero-content">
-
-            <span>ABOUT RICHA WORLD TRAVELS</span>
-
-            <h1>Creating Memorable Journeys Since 2015</h1>
-
-            <p>
-
-                Established in 2015, Richa World Travels began with a simple vision — to create travel experiences that bring happiness, comfort, and unforgettable memories to every traveller.
-
-                Since our beginning, the trust and love of our clients have inspired us to continuously deliver perfection, personalized service, and exceptional value for money.
-
-                We believe transparency is the foundation of every successful journey, and we maintain honesty, clarity, and trust at every step of your travel experience.
-
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= COMPANY INTRO ================= -->
-
-<section class="company-story">
-
+<main>
+  <section class="page-banner">
+    <div class="container"><h1>Creating Memorable Journeys Since 2015</h1><p>Established in 2015, Richa World Travels delivers transparent, personalized luxury holidays and complete travel assistance.</p></div>
+  </section>
+  <section class="company-story">
     <div class="container story-grid">
-
-        <div class="story-text">
-
-            <span class="section-tag">OUR STORY</span>
-
-            <h2>Every Journey Begins With Trust</h2>
-
-            <p>
-
-                Founded in 2015, <strong>Richa World Travels</strong> has been creating meaningful travel experiences with a commitment to trust, transparency, and personalized service.
-
-            </p>
-
-            <p>
-
-                Over the years, we have helped travellers discover beautiful destinations by providing carefully planned holidays, reliable travel solutions, and seamless experiences from start to finish.
-
-            </p>
-
-            <p>
-
-                We believe every journey is unique, and every traveller deserves attention, comfort, and complete peace of mind. Our goal is not just to arrange trips, but to create memories that last a lifetime.
-
-            </p>
-
-            <p>
-
-                With our experience, trusted network, and passion for travel, we continue to make every journey smooth, enjoyable, and unforgettable.
-
-            </p>
-
-        </div>
-
-        <div class="story-image">
-
-            <img src="images/about/about-story.jpg" alt="Richa World Travels">
-
-        </div>
-
+      <div class="story-text">
+        <span class="section-title" style="text-align:left;margin:0"><span>OUR STORY</span></span>
+        <h2>Every Journey Begins With Trust</h2>
+        <p>Founded in 2015, <strong>Richa World Travels</strong> crafts customized domestic and international vacations with honesty, clarity, and care.</p>
+        <p>From flights and luxury resorts to cruises, visas, and forex, we support travelers before, during, and after every trip.</p>
+      </div>
+      <div class="story-image"><img src="images/hero/hero4.jpg" alt="Coastal luxury resort"></div>
     </div>
-
-</section>
-
-<!-- ================= MISSION & VISION ================= -->
-
-<section class="mission-vision">
-
+  </section>
+  <section class="mission-vision">
+    <div class="container mission-grid">
+      <div class="mission-card"><h3>Our Mission</h3><p>Deliver seamless, transparent travel planning and attentive service so every traveler returns with lasting memories.</p></div>
+      <div class="mission-card"><h3>Our Vision</h3><p>Be one of India's most trusted holiday partners known for curated hospitality and dependable support.</p></div>
+    </div>
+  </section>
+  <section class="strength-section">
     <div class="container">
-
-        <div class="section-title">
-
-            <span>OUR VALUES</span>
-
-            <h2>Mission & Vision</h2>
-
-        </div>
-
-
-        <div class="mission-grid">
-
-
-            <div class="mission-card">
-
-                <h3>Our Mission</h3>
-
-                <p>
-
-                    To create exceptional travel experiences through honesty,
-                    transparency, and personalized service, ensuring every
-                    journey is planned with care and every traveller returns
-                    with unforgettable memories.
-
-                </p>
-
-            </div>
-
-
-
-            <div class="mission-card">
-
-                <h3>Our Vision</h3>
-
-                <p>
-
-                    To become one of India's most trusted travel companies
-                    by delivering exceptional service and creating meaningful
-                    travel experiences around the world.
-
-                </p>
-
-            </div>
-
-
-        </div>
-
+      <div class="section-title"><span>OUR EXPERTISE</span><h2>What We Do Best</h2></div>
+      <div class="strength-grid">
+        <div class="strength-card"><div class="strength-icon"><i class="fa-solid fa-earth-asia"></i></div><h3>Domestic &amp; International Tours</h3></div>
+        <div class="strength-card"><div class="strength-icon"><i class="fa-solid fa-hotel"></i></div><h3>Luxury Hotels &amp; Resorts</h3></div>
+        <div class="strength-card"><div class="strength-icon"><i class="fa-solid fa-heart"></i></div><h3>Honeymoon Packages</h3></div>
+        <div class="strength-card"><div class="strength-icon"><i class="fa-solid fa-briefcase"></i></div><h3>Corporate &amp; Group Travel</h3></div>
+      </div>
     </div>
-
-</section>
-
-
-
-<!-- ================= OUR STRENGTH ================= -->
-
-
-<section class="strength-section">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>OUR EXPERTISE</span>
-
-            <h2>What We Do Best</h2>
-
-        </div>
-
-        <div class="strength-grid">
-
-            <div class="strength-card">
-                <div class="strength-icon">
-                    <i class="fa-solid fa-earth-asia"></i>
-                </div>
-                <h3>Domestic & International Tours</h3>
-            </div>
-
-            <div class="strength-card">
-                <div class="strength-icon">
-                    <i class="fa-solid fa-hotel"></i>
-                </div>
-                <h3>Luxury Hotels & Resorts</h3>
-            </div>
-
-            <div class="strength-card">
-                <div class="strength-icon">
-                    <i class="fa-solid fa-heart"></i>
-                </div>
-                <h3>Honeymoon Packages</h3>
-            </div>
-
-            <div class="strength-card">
-                <div class="strength-icon">
-                    <i class="fa-solid fa-people-group"></i>
-                </div>
-                <h3>Family Holidays</h3>
-            </div>
-
-            <div class="strength-card">
-                <div class="strength-icon">
-                    <i class="fa-solid fa-briefcase"></i>
-                </div>
-                <h3>Corporate Travel</h3>
-            </div>
-
-            <div class="strength-card">
-                <div class="strength-icon">
-                    <i class="fa-solid fa-users"></i>
-                </div>
-                <h3>Group Tours</h3>
-            </div>
-
-            <div class="strength-card">
-                <div class="strength-icon">
-                    <i class="fa-solid fa-plane-departure"></i>
-                </div>
-                <h3>Flight Ticketing</h3>
-            </div>
-
-            <div class="strength-card">
-                <div class="strength-icon">
-                    <i class="fa-solid fa-money-bill-transfer"></i>
-                </div>
-                <h3>Visa & Forex Services</h3>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- ================= CTA ================= -->
-
-
-<section class="about-cta">
-
-    <div class="overlay"></div>
-
-
-    <div class="container">
-
-
-        <div class="cta-content">
-
-
-            <h2>
-
-                Ready For Your Next Journey?
-
-            </h2>
-
-
-            <p>
-
-                Every unforgettable journey begins with the right plan.
-                Let our travel experts create a personalized experience
-                designed around your dreams, comfort, and expectations.
-
-            </p>
-
-
-            <a href="contact.html" class="btn-primary">
-
-                Plan My Trip
-
-            </a>
-
-
-        </div>
-
-
-    </div>
-
-
-</section>
-
-
-<footer class="site-footer">
+  </section>
+</main>
+<footer class="site-footer" aria-label="Richa World Travels contact information">
   <div class="footer-brand">
     <h2>RICHA WORLD TRAVELS</h2>
     <h4>Luxury Holidays Worldwide</h4>
   </div>
-
   <div class="footer-contact-row">
-    <a class="footer-contact-item" href="tel:+919672999697"><i class="fas fa-phone"></i><span>+91 96729 99697</span></a>
-    <a class="footer-contact-item" href="mailto:tinu.umesh@gmail.com"><i class="fas fa-envelope"></i><span>tinu.umesh@gmail.com</span></a>
-    <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Rajasthan, India</span></div>
+    <a class="footer-contact-item" href="tel:+919672999697"><i class="fa-solid fa-phone"></i> +91 96729 99697</a>
+    <a class="footer-contact-item" href="mailto:tinu.umesh@gmail.com"><i class="fa-solid fa-envelope"></i> tinu.umesh@gmail.com</a>
+    <span class="footer-contact-item"><i class="fa-solid fa-location-dot"></i> Rajasthan, India</span>
     <div class="footer-social">
-      <span class="footer-social-label">Follow Us:</span>
-      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-      <a href="https://wa.me/919672999697" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <span>Follow Us:</span>
+      <a href="#" aria-label="Instagram (link to be added later)"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook (link to be added later)"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="YouTube (link to be added later)"><i class="fa-brands fa-youtube"></i></a>
     </div>
   </div>
-
   <div class="footer-bottom">
-    <p>© 2026 Richa World Travels. All Rights Reserved.</p>
+    <p>&copy; 2026 Richa World Travels. All Rights Reserved.</p>
   </div>
 </footer>
+<a href="https://wa.me/919672999697" target="_blank" rel="noopener" class="whatsapp" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button id="topBtn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="js/script.js"></script>
+</body>
+</html>
