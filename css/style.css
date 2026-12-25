@@ -538,3 +538,181 @@ section { padding: 64px 0; }
   .lightbox-prev { left: 24%; }
   .lightbox-next { right: 24%; }
 }
+/* Exact visual-match styling for About Us page */
+.about-img-banner {
+  padding: 22px 0;
+  background: linear-gradient(180deg, #163A4A 0%, #1C4A5D 100%);
+  border-bottom: 2px solid var(--brass);
+}
+.about-banner-frame {
+  border: 1px solid rgba(230, 196, 122, 0.55);
+  border-radius: 4px;
+  padding: 28px 32px;
+  text-align: center;
+}
+.about-vision-title {
+  font-family: 'Playfair Display', serif;
+  color: #FFFFFF;
+  font-size: clamp(28px, 3.4vw, 44px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+.about-vision-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(14px, 1.45vw, 18px);
+  font-weight: 400;
+  color: #F4F1EA;
+  line-height: 1.48;
+  max-width: 780px;
+  margin: 0 auto;
+}
+.about-img-story {
+  padding: 40px 0 32px;
+  background: #FAF7F2;
+}
+.about-body-heading {
+  font-family: 'Playfair Display', serif;
+  color: #163A4A;
+  font-size: clamp(24px, 2.35vw, 32px);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.about-img-portrait {
+  float: right;
+  width: min(295px, 33%);
+  margin: 6px 0 18px 34px;
+  background: #FAF7F2;
+  border: 1px solid #DFD5C0;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 10px 24px rgba(22, 58, 74, 0.12);
+}
+.about-img-portrait img {
+  width: 100%;
+  aspect-ratio: 1 / 1.05;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 4px;
+}
+.about-img-portrait .founder-caption {
+  border-top: 0;
+  padding: 12px 4px 4px;
+  text-align: center;
+  gap: 2px;
+}
+.about-img-portrait .founder-caption strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #163A4A;
+}
+.about-img-portrait .founder-caption span:not(.portrait-diamond) {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.88rem;
+  color: #475569;
+  font-weight: 400;
+}
+.portrait-diamond {
+  color: #C99A3E;
+  font-size: 0.65rem;
+  line-height: 1;
+  margin-top: 6px;
+}
+.about-flow-copy .story-lead {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.96rem;
+  line-height: 1.62;
+  color: #2A3441;
+  margin-bottom: 14px;
+}
+.about-img-philosophy {
+  padding: 34px 0 36px;
+  background: #F4EFE6;
+  border-top: 1px solid #E5DEC9;
+}
+.about-philosophy-heading {
+  font-family: 'Playfair Display', serif;
+  color: #163A4A;
+  font-size: clamp(24px, 2.4vw, 32px);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 22px;
+}
+.philosophy-card-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.philosophy-card-item {
+  background: #FFFFFF;
+  border: 1px solid #E6DEC9;
+  border-radius: 8px;
+  padding: 20px 16px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(22, 58, 74, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.philosophy-card-item i {
+  font-size: 1.55rem;
+  color: #C99A3E;
+}
+.philosophy-card-item span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #163A4A;
+  line-height: 1.4;
+}
+.about-closing-line {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.18rem;
+  color: #163A4A;
+  margin-top: 24px;
+}
+.about-flourish {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #C99A3E;
+  font-size: 1.15rem;
+  margin-top: 8px;
+}
+.about-flourish span {
+  width: 58px;
+  height: 1px;
+  background: rgba(201, 154, 62, 0.55);
+  display: inline-block;
+}
+.site-footer .footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-bottom: 12px;
+}
+.site-footer .footer-brand { text-align: left; margin-bottom: 0; }
+.site-footer .footer-contact-row { padding: 0; gap: 8px 12px; }
+.site-footer .footer-sep { color: rgba(230, 196, 122, 0.55); font-size: 13px; }
+@media (max-width: 900px) {
+  .philosophy-card-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .site-footer .footer-inner { justify-content: center; text-align: center; }
+  .site-footer .footer-brand { text-align: center; }
+}
+@media (max-width: 768px) {
+  .about-img-portrait {
+    float: none;
+    width: min(290px, 100%);
+    margin: 0 auto 20px;
+  }
+  .philosophy-card-row { grid-template-columns: 1fr; }
+  .footer-sep { display: none; }
+}
