@@ -32,55 +32,53 @@
 <main>
   <section class="destinations-page">
     <div class="container">
-      <div class="section-title"><span>EXPLORE THE WORLD</span><h2>Popular Destinations</h2><p>Select a destination below to preview highlights and travel windows.</p></div>
+      <div class="section-title"><span>EXPLORE THE WORLD</span><h2>Popular Destinations</h2><p>Select a destination card to view seasons, best travel months, highlights, and full-screen galleries.</p></div>
       <div class="destination-grid">
-        <div class="destination-card active" data-place="dubai"><img src="images/destinations/dubai.jpg" alt="Dubai"><div class="destination-overlay"><h3>Dubai</h3><i class="fa-solid fa-chevron-down"></i></div></div>
-        <div class="destination-card" data-place="bali"><img src="images/destinations/bali.jpg" alt="Bali"><div class="destination-overlay"><h3>Bali</h3><i class="fa-solid fa-chevron-down"></i></div></div>
-        <div class="destination-card" data-place="maldives"><img src="images/destinations/maldives.jpg" alt="Maldives"><div class="destination-overlay"><h3>Maldives</h3><i class="fa-solid fa-chevron-down"></i></div></div>
-        <div class="destination-card" data-place="mauritius"><img src="images/destinations/mauritius.jpg" alt="Mauritius"><div class="destination-overlay"><h3>Mauritius</h3><i class="fa-solid fa-chevron-down"></i></div></div>
+        <button type="button" class="destination-card active" data-place="dubai"><img src="images/destinations/dubai.jpg" alt="Dubai"><div class="destination-overlay"><h3>Dubai</h3><i class="fa-solid fa-chevron-down"></i></div></button>
+        <button type="button" class="destination-card" data-place="bali"><img src="images/destinations/bali.jpg" alt="Bali"><div class="destination-overlay"><h3>Bali</h3><i class="fa-solid fa-chevron-down"></i></div></button>
+        <button type="button" class="destination-card" data-place="maldives"><img src="images/destinations/maldives.jpg" alt="Maldives"><div class="destination-overlay"><h3>Maldives</h3><i class="fa-solid fa-chevron-down"></i></div></button>
+        <button type="button" class="destination-card" data-place="mauritius"><img src="images/destinations/mauritius.jpg" alt="Mauritius"><div class="destination-overlay"><h3>Mauritius</h3><i class="fa-solid fa-chevron-down"></i></div></button>
       </div>
-      <div class="destination-details" id="destinationDetails">
-        <div class="details-left">
-          <h2 id="destinationTitle">Dubai</h2>
-          <h3>Overview</h3>
-          <p id="destinationDescription"></p>
-          <h3>Best Time To Visit</h3>
-          <p id="bestTime"></p>
-          <h3>Highlights</h3>
-          <ul id="highlights"></ul>
+
+      <div id="extraDestinationsGrid" class="destination-grid destination-grid-extra" hidden>
+        <button type="button" class="destination-card" data-place="switzerland"><img src="images/hero/hero1.jpg" alt="Switzerland"><div class="destination-overlay"><h3>Switzerland</h3><i class="fa-solid fa-chevron-down"></i></div></button>
+        <button type="button" class="destination-card" data-place="singapore"><img src="images/hero/hero2.jpg" alt="Singapore"><div class="destination-overlay"><h3>Singapore</h3><i class="fa-solid fa-chevron-down"></i></div></button>
+        <button type="button" class="destination-card" data-place="vietnam"><img src="images/hero/hero3.jpg" alt="Vietnam"><div class="destination-overlay"><h3>Vietnam</h3><i class="fa-solid fa-chevron-down"></i></div></button>
+        <button type="button" class="destination-card" data-place="rajasthan"><img src="images/hero/hero4.jpg" alt="Rajasthan"><div class="destination-overlay"><h3>Rajasthan</h3><i class="fa-solid fa-chevron-down"></i></div></button>
+      </div>
+
+      <div class="expand-destinations-wrap">
+        <button type="button" id="toggleMoreDestinations" class="expand-destinations-btn" aria-expanded="false" aria-controls="extraDestinationsGrid">
+          <i class="fa-solid fa-plus"></i> Show More Destinations
+        </button>
+      </div>
+
+      <div id="destination-details" class="destination-details" tabindex="-1">
+        <div class="destination-info">
+          <h3 id="placeTitle">Dubai</h3>
+          <p id="placeDesc">Modern architecture, desert safaris, luxury shopping, and seamless family or corporate itineraries.</p>
+          <p class="best-time"><strong>Best Time to Visit:</strong> <span id="placeBestTime">November to March</span></p>
+          <div id="placeSeasons" class="season-breakdown"></div>
+          <div id="placeHighlights" class="highlights"></div>
+          <a class="cta-button" href="contact.html"><i class="fa-solid fa-calendar-check"></i> Request Custom Itinerary</a>
         </div>
-        <div class="details-right">
-          <img id="gallery1" src="images/destinations/dubai.jpg" alt="Destination preview 1">
-          <img id="gallery2" src="images/hero/hero1.jpg" alt="Destination preview 2">
-          <img id="gallery3" src="images/hero/hero2.jpg" alt="Destination preview 3">
-          <img id="gallery4" src="images/hero/hero4.jpg" alt="Destination preview 4">
+        <div class="destination-gallery-wrap">
+          <p class="gallery-hint"><i class="fa-solid fa-expand"></i> Tap any photo to open full-screen &amp; swipe left/right</p>
+          <div id="placeGallery" class="destination-gallery"></div>
         </div>
       </div>
     </div>
   </section>
 </main>
-<footer class="site-footer" aria-label="Richa World Travels contact information">
-  <div class="footer-brand">
-    <h2>RICHA WORLD TRAVELS</h2>
-    <h4>Luxury Holidays Worldwide</h4>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h3>Richa World Travels</h3><p>Established in 2015, crafting personalized luxury holidays, flights, hotels, cruises, visas, and forex assistance.</p></div>
+    <div><h4>Quick Links</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="services.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Contact</h4><p>Jaipur, Rajasthan, India</p><p><a href="mailto:info@richaworldtravels.com">info@richaworldtravels.com</a></p></div>
   </div>
-  <div class="footer-contact-row">
-    <a class="footer-contact-item" href="tel:+919672999697"><i class="fa-solid fa-phone"></i> +91 96729 99697</a>
-    <a class="footer-contact-item" href="mailto:tinu.umesh@gmail.com"><i class="fa-solid fa-envelope"></i> tinu.umesh@gmail.com</a>
-    <span class="footer-contact-item"><i class="fa-solid fa-location-dot"></i> Rajasthan, India</span>
-    <div class="footer-social">
-      <span>Follow Us:</span>
-      <a href="#" aria-label="Instagram (link to be added later)"><i class="fa-brands fa-instagram"></i></a>
-      <a href="#" aria-label="Facebook (link to be added later)"><i class="fa-brands fa-facebook-f"></i></a>
-      <a href="#" aria-label="YouTube (link to be added later)"><i class="fa-brands fa-youtube"></i></a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>&copy; 2026 Richa World Travels. All Rights Reserved.</p>
-  </div>
+  <div class="footer-bottom"><p>&copy; 2026 Richa World Travels. All rights reserved.</p></div>
 </footer>
-<a href="https://wa.me/919672999697" target="_blank" rel="noopener" class="whatsapp" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-<button id="topBtn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<button id="topBtn" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
 <script src="js/script.js"></script>
 </body>
 </html>
