@@ -538,3 +538,95 @@ section { padding: 64px 0; }
   .lightbox-prev { left: 24%; }
   .lightbox-next { right: 24%; }
 }
+
+/* Compact About page wrap layout */
+.about-compact-banner {
+  padding: 34px 0;
+}
+.about-vision-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(26px, 3.2vw, 40px);
+  line-height: 1.15;
+  white-space: nowrap;
+  margin-bottom: 8px;
+}
+.about-vision-subtitle {
+  font-size: clamp(14px, 1.45vw, 17px);
+  line-height: 1.45;
+  max-width: 980px;
+  margin: 0 auto;
+}
+.about-compact-story {
+  padding: 30px 0 22px;
+}
+.about-wrap-flow::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.about-float-portrait {
+  float: right;
+  width: min(300px, 36%);
+  margin: 2px 0 14px 26px;
+}
+.about-float-portrait img {
+  height: 290px;
+  object-fit: cover;
+}
+.about-flow-copy .story-lead {
+  font-size: 1.02rem;
+  line-height: 1.62;
+  margin-bottom: 10px;
+}
+.about-compact-philosophy {
+  padding: 24px 0 32px;
+}
+.about-philosophy-heading {
+  font-family: 'Playfair Display', serif;
+  color: var(--ink-primary);
+  font-size: clamp(24px, 2.4vw, 32px);
+  text-align: center;
+  margin-bottom: 6px;
+}
+.about-philosophy-intro {
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: 0.98rem;
+  margin-bottom: 14px;
+}
+.philosophy-points-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 18px;
+  max-width: 920px;
+  margin: 0 auto;
+}
+.philosophy-points-list li {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-left: 3px solid var(--brass);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: var(--ink-primary);
+  font-weight: 600;
+  font-size: 0.96rem;
+}
+.about-closing-line {
+  text-align: center;
+  color: var(--ink-primary);
+  font-size: 1.05rem;
+  margin-top: 16px;
+}
+@media (max-width: 820px) {
+  .about-vision-title {
+    white-space: normal;
+  }
+  .about-float-portrait {
+    float: none;
+    width: min(280px, 100%);
+    margin: 0 auto 18px;
+  }
+  .philosophy-points-list {
+    grid-template-columns: 1fr;
+  }
+}
